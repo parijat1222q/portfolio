@@ -98,6 +98,7 @@ h3 { font-size: 1.1rem; letter-spacing: -0.01em; }
 .oss li { border: 1px solid var(--line); border-radius: 14px; padding: 20px 22px; background: var(--bg2); transition: border-color .2s, transform .2s; }
 .oss li:hover { border-color: #3a3f48; transform: translateY(-2px); }
 .oss a { color: var(--accent); font-size: 0.88rem; }
+.oss h3 { margin-top: 8px; font-size: 1.02rem; }
 .oss a:hover { text-decoration: underline; }
 .oss p { margin-top: 8px; color: var(--muted); font-size: 0.95rem; }
 .more { margin-top: 26px; }

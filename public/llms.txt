@@ -1,6 +1,6 @@
 # Parijat Biswas
 
-> Backend engineer from Kolkata, India. Founding Engineer at Inferred (healthcare digital twin platform). IdeaJam 2026 winner. 15 merged bug-fix pull requests across 14 open source projects. B.Tech in Computer Science, 2024 to 2028.
+> Backend engineer from Kolkata, India. Founding Engineer at Inferred (healthcare digital twin platform). IdeaJam 2026 winner. 36 merged pull requests across 25 open source projects. B.Tech in Computer Science, 2024 to 2028.
 
 ## Links
 - [Portfolio](https://parijatbiswas.vercel.app/): projects, open source work, experience, certifications

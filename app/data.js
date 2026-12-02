@@ -10,7 +10,7 @@ export const SITE = {
 };
 
 export const stats = [
-  { value: '15', label: 'bug-fix PRs merged', note: 'across 14 open source projects' },
+  { value: '36', label: 'pull requests merged', note: 'across 25 open source projects' },
   { value: '1st', label: 'IdeaJam 2026', note: 'JIS Group startup competition, with Inferred' },
   { value: '10+', label: 'certifications', note: 'cloud, AI/ML, data, Docker and Kubernetes' },
 ];
@@ -37,17 +37,16 @@ export const experience = [
 ];
 
 export const openSource = [
-  { repo: 'redis/redis-py', fix: 'Stream lag metrics were dropped for unified XREAD and XREADGROUP responses.' },
-  { repo: 'mozilla/rhino', fix: 'decodeURI replaced valid U+FFFE and U+FFFF code points with the replacement character.' },
-  { repo: 'apache/commons-math', fix: 'Quantiles came out wrong for unsorted values with duplicate masses.' },
-  { repo: 'gorakhargosh/watchdog', fix: 'Renaming a hard link reported both a move and a delete event.' },
-  { repo: 'peter-wangxu/persist-queue', fix: 'Cancelling a file-backed write mid-append could leave a later item unreachable.' },
-  { repo: 'cpburnz/python-pathspec', fix: 'Slashes inside gitignore bracket expressions did not match Git.' },
-  { repo: 'python-babel/babel', fix: 'Generated JavaScript plural rules misclassified negative counts.' },
-  { repo: 'pydantic/pydantic-extra-types', fix: 'A non-string $schema value raised a raw exception instead of a ValidationError.' },
-  { repo: 'cdgriffith/Box', fix: 'Index-based insert, pop and delete on a BoxList lost the attached comments.' },
-  { repo: 'caleb531/automata', fix: 'A valid automaton could be converted into an invalid regular expression.' },
+  { repo: 'redis/redis-py', title: 'Record stream lag for unified XREAD responses', pr: 4504, href: 'https://github.com/redis/redis-py/pull/4504', note: 'Stream lag metrics were dropped for unified XREAD and XREADGROUP responses.' },
+  { repo: 'scipy/scipy', title: 'Divide by the TRSYL scale factor in the Sylvester and Lyapunov solvers', pr: 26805, href: 'https://github.com/scipy/scipy/pull/26805', note: 'Fixes the scale factor used by the Sylvester and Lyapunov solvers.' },
+  { repo: 'mozilla/rhino', title: 'Preserve valid noncharacters when decoding URIs', pr: 2581, href: 'https://github.com/mozilla/rhino/pull/2581', note: 'decodeURI replaced valid U+FFFE and U+FFFF code points.' },
+  { repo: 'apache/commons-math', title: 'Order enumerated real masses when computing quantiles', pr: 353, href: 'https://github.com/apache/commons-math/pull/353', note: 'Quantiles were wrong for unsorted values with duplicate masses.' },
+  { repo: 'jgrapht/jgrapht', title: 'Preserve edge-distinct paths in bounded-pruned Yen', pr: 1419, href: 'https://github.com/jgrapht/jgrapht/pull/1419', note: 'The Yen k-shortest-paths search now keeps edge-distinct paths when it prunes.' },
+  { repo: 'gorakhargosh/watchdog', title: 'Fix duplicate polling events when renaming a hard link', pr: 1426, href: 'https://github.com/gorakhargosh/watchdog/pull/1426', note: 'A rename reported both a move and a delete event.' },
 ];
+
+export const MERGED_PRS_URL =
+  'https://github.com/search?q=is%3Apr+author%3Aparijat1222q+is%3Amerged+is%3Apublic+-user%3Aparijat1222q&type=pullrequests';
 
 export const projects = [
   {
@@ -108,8 +107,8 @@ export const writing = [
     tag: 'Community',
   },
   {
-    title: '15 bug-fix PRs across 14 projects',
-    text: 'A small, focused fix for a real bug beats a big change. Each fix explained in one line.',
+    title: 'Merged open source pull requests, one line each',
+    text: 'A small, focused fix for a real bug beats a big change. Fixes in redis-py, rhino, commons-math and more.',
     tag: 'Open source',
   },
   {

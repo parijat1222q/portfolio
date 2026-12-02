@@ -7,7 +7,7 @@ const mono = JetBrains_Mono({ subsets: ['latin'], variable: '--font-mono', displ
 
 const title = 'Parijat Biswas | Backend Engineer and Open Source Contributor';
 const description =
-  'Parijat Biswas is a backend engineer from Kolkata. Founding Engineer at Inferred, IdeaJam 2026 winner, and a contributor with 15 merged bug-fix PRs across 14 open source projects.';
+  'Parijat Biswas is a backend engineer from Kolkata. Founding Engineer at Inferred, IdeaJam 2026 winner, and a contributor with 36 merged pull requests across 25 open source projects.';
 
 export const metadata = {
   metadataBase: new URL(SITE.url),

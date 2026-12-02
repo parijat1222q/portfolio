@@ -2,7 +2,7 @@ import Image from 'next/image';
 import Reveal from '../components/Reveal';
 import Spotlight from '../components/Spotlight';
 import {
-  SITE, stats, experience, openSource, projects, certifications, writing, skills,
+  SITE, MERGED_PRS_URL, stats, experience, openSource, projects, certifications, writing, skills,
 } from './data';
 
 const jsonLd = {
@@ -110,18 +110,19 @@ export default function Home() {
         <section id="open-source" className="section" aria-labelledby="oss-h">
           <Heading n="02" id="oss-h">Open source</Heading>
           <Reveal as="p" className="intro">
-            I look for real bugs in libraries people depend on and send small, clean fixes. These are merged.
+            I look for real bugs in libraries people depend on and send small, clean fixes. Six of my merged pull requests:
           </Reveal>
           <ul className="oss">
             {openSource.map((o, i) => (
-              <Reveal as="li" key={o.repo} delay={(i % 4) * 60}>
-                <a className="mono" href={`https://github.com/${o.repo}`} rel="noopener noreferrer">{o.repo}</a>
-                <p>{o.fix}</p>
+              <Reveal as="li" key={o.href} delay={(i % 2) * 60}>
+                <a className="mono" href={o.href} rel="noopener noreferrer">{o.repo} #{o.pr}</a>
+                <h3>{o.title}</h3>
+                <p>{o.note}</p>
               </Reveal>
             ))}
           </ul>
           <Reveal as="p" className="more">
-            <a href="https://github.com/pulls?q=is%3Apr+author%3Aparijat1222q+is%3Amerged" rel="noopener noreferrer">
+            <a href={MERGED_PRS_URL} rel="noopener noreferrer">
               See every merged pull request on GitHub <span aria-hidden="true">&rarr;</span>
             </a>
           </Reveal>

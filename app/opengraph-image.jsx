@@ -13,7 +13,7 @@ export default function Image() {
           <div style={{ fontSize: 112, fontWeight: 700, lineHeight: 1 }}>Parijat Biswas</div>
           <div style={{ fontSize: 40, marginTop: 24, color: '#a9a69e' }}>Backend engineer. Founding Engineer at Inferred.</div>
         </div>
-        <div style={{ fontSize: 30, color: '#a9a69e', display: 'flex' }}>15 merged bug-fix PRs across 14 open source projects</div>
+        <div style={{ fontSize: 30, color: '#a9a69e', display: 'flex' }}>36 merged pull requests across 25 open source projects</div>
       </div>
     ),
     size
