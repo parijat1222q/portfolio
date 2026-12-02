@@ -125,24 +125,6 @@ export const writing = [
     tag: 'Medium',
     href: 'https://medium.com/@parijatb32/microservices-architecture-the-hidden-engine-behind-spotify-wrapped-7b65ebea2419',
   },
-  {
-    title: 'DevFest Kolkata 2026: what the speakers taught me',
-    text: 'Takeaways from nine talks on AI agents, on-device AI with Gemma, and Google ADK.',
-    tag: 'LinkedIn post',
-    href: 'https://www.linkedin.com/feed/update/urn:li:activity:7530968696723435520/',
-  },
-  {
-    title: 'Merged open source pull requests, one line each',
-    text: 'A small, focused fix for a real bug beats a big change. Fixes in redis-py, rhino, commons-math and more.',
-    tag: 'LinkedIn post',
-    href: 'https://www.linkedin.com/feed/update/urn:li:activity:7527476776563007488/',
-  },
-  {
-    title: 'Inferred wins IdeaJam 2026',
-    text: 'How we pitched a sovereign digital twin platform for healthcare and what the jury said.',
-    tag: 'LinkedIn post',
-    href: 'https://www.linkedin.com/feed/update/urn:li:activity:7462457078817652737/',
-  },
 ];
 
 export const skills = {
