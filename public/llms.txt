@@ -1,0 +1,15 @@
+# Parijat Biswas
+
+> Backend engineer from Kolkata, India. Founding Engineer at Inferred (healthcare digital twin platform). IdeaJam 2026 winner. 15 merged bug-fix pull requests across 14 open source projects. B.Tech in Computer Science, 2024 to 2028.
+
+## Links
+- [Portfolio](https://parijatbiswas.vercel.app/): projects, open source work, experience, certifications
+- [GitHub](https://github.com/parijat1222q): code and open source forks
+- [LinkedIn](https://www.linkedin.com/in/parijat-biswas1/): experience, certifications and posts
+- [Resume (PDF)](https://parijatbiswas.vercel.app/Parijat-Biswas-Resume.pdf)
+
+## Contact
+- Email: parijatb32@gmail.com
+
+## Skills
+Python, Java, JavaScript, TypeScript, Node.js, Flask, FastAPI, PostgreSQL, MongoDB, Redis, Neo4j, Docker, Kubernetes, Google Cloud, TensorFlow.
