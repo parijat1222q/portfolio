@@ -115,7 +115,11 @@ h3 { font-size: 1.1rem; letter-spacing: -0.01em; }
 .posts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
 .post { border-left: 2px solid var(--accent); padding: 6px 0 6px 20px; }
 .post h3 { margin: 6px 0; }
-.post p:last-child { color: var(--muted); font-size: 0.95rem; }
+.post p { color: var(--muted); font-size: 0.95rem; }
+.post h3 a:hover, .c-name a:hover { color: var(--accent); }
+.post .read { display: inline-block; margin-top: 8px; color: var(--accent); font-weight: 600; font-size: 0.92rem; }
+.post .read:hover { text-decoration: underline; }
+.c-name a { text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 4px; }
 
 .certs { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 40px; }
 .certs li { padding: 16px 0; border-bottom: 1px solid var(--line); display: grid; grid-template-columns: 1fr auto; gap: 2px 16px; }

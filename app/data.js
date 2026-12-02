@@ -88,33 +88,60 @@ export const projects = [
 ];
 
 export const certifications = [
-  { name: 'Neo4j Certified Professional', by: 'Neo4j', when: 'Jun 2025' },
-  { name: 'Google AI-ML Virtual Internship', by: 'AICTE and Google for Developers', when: 'Jul 2025' },
-  { name: 'Fundamentals of Docker and Kubernetes', by: 'Scaler', when: 'Jan 2026' },
-  { name: 'Data Analytics Job Simulation', by: 'Deloitte Australia, Forage', when: 'Nov 2025' },
-  { name: 'Python 3.4.3 Training', by: 'Spoken Tutorial, IIT Bombay', when: 'Nov 2025' },
-  { name: 'PromptGen 2025 Workshop', by: 'MLSA SurTech', when: 'Sep 2025' },
-  { name: 'Android App Development', by: 'Ardent Computech', when: 'Apr 2026' },
-  { name: 'Web Dev with AngularJS and Node.js', by: 'Ardent Computech', when: '2026' },
-  { name: 'Google Cloud Skills Boost, Arcade', by: 'Google Cloud', when: 'Aug to Dec 2024' },
-  { name: 'IdeaJam 2026 Winner', by: 'JIS Group', when: 'Apr 2026' },
+  { name: 'Neo4j Certified Professional', by: 'Neo4j', when: 'Jun 2025', href: 'https://graphacademy.neo4j.com/c/7c0ec9ae-5d42-4e54-8ce5-e6b6a0d411c5/' },
+  { name: 'Google AI-ML Virtual Internship', by: 'AICTE and Google for Developers', when: 'Jul 2025', href: 'https://aictecert.eduskillsfoundation.org/pages/home/verify.php?cert=f2d7584c7634bbe249202cce39f08b60' },
+  { name: 'Fundamentals of Docker and Kubernetes', by: 'Scaler', when: 'Jan 2026', href: 'https://moonshot.scaler.com/s/sl/Vs_Rf-5YtA' },
+  { name: 'Data Analytics Job Simulation', by: 'Deloitte Australia, Forage', when: 'Nov 2025', href: 'https://www.theforage.com/completion-certificates/9PBTqmSxAf6zZTseP/io9DzWKe3PTsiS6GG_9PBTqmSxAf6zZTseP_69158495c54ec440e174926a_1763019487158_completion_certificate.pdf' },
+  { name: 'Python 3.4.3 Training', by: 'Spoken Tutorial, IIT Bombay', when: 'Nov 2025', href: 'https://www.linkedin.com/in/parijat-biswas1/overlay/Certifications/1511773520/treasury/' },
+  { name: 'PromptGen 2025 Workshop', by: 'MLSA SurTech', when: 'Sep 2025', href: 'https://www.linkedin.com/in/parijat-biswas1/overlay/Certifications/275560941/treasury/' },
+  { name: 'Android App Development', by: 'Ardent Computech', when: 'Apr 2026', href: 'https://certificate.ardentsoftware.co.in/generate/192987' },
+  { name: 'Web Dev with AngularJS and Node.js', by: 'Ardent Computech', when: '2026', href: 'https://www.linkedin.com/in/parijat-biswas1/overlay/Certifications/282140719/treasury/' },
+  { name: 'Google Cloud Skills Boost, Arcade', by: 'Google Cloud', when: 'Aug to Dec 2024', href: 'https://www.linkedin.com/feed/update/urn:li:activity:7316534426786545664/' },
+  { name: 'IdeaJam 2026 Winner', by: 'JIS Group', when: 'Apr 2026', href: 'https://www.linkedin.com/in/parijat-biswas1/overlay/Certifications/727690399/treasury/' },
 ];
 
 export const writing = [
   {
+    title: 'Is the AI Infrastructure Bubble Showing Its First Major Crack?',
+    text: 'What Oracle invoking a force majeure clause with a data center financing partner says about AI infrastructure spending.',
+    tag: 'LinkedIn article',
+    href: 'https://www.linkedin.com/pulse/ai-infrastructure-bubble-showing-its-first-major-crack-parijat-biswas-mk5tf/',
+  },
+  {
+    title: 'Accuracy Alone Isn\u2019t Enough: Rethinking Digital Twins for Real-World Decisions',
+    text: 'Why a digital twin has to support decisions, not just mirror reality with dashboards and forecasts.',
+    tag: 'LinkedIn article',
+    href: 'https://www.linkedin.com/pulse/accuracy-alone-isnt-enough-rethinking-digital-twins-decisions-biswas-j2u8c/',
+  },
+  {
+    title: 'How Systems Talk: The Different API Styles',
+    text: 'REST and the other API paradigms, explained with one picture: asking a huge library for data.',
+    tag: 'LinkedIn article',
+    href: 'https://www.linkedin.com/pulse/how-systems-talk-different-api-styles-parijat-biswas-wf3me/',
+  },
+  {
+    title: 'Microservices Architecture: The Hidden Engine Behind Spotify Wrapped',
+    text: 'How Spotify designs, scales and delivers millions of personalized reports with distributed systems.',
+    tag: 'Medium',
+    href: 'https://medium.com/@parijatb32/microservices-architecture-the-hidden-engine-behind-spotify-wrapped-7b65ebea2419',
+  },
+  {
     title: 'DevFest Kolkata 2026: what the speakers taught me',
     text: 'Takeaways from nine talks on AI agents, on-device AI with Gemma, and Google ADK.',
-    tag: 'Community',
+    tag: 'LinkedIn post',
+    href: 'https://www.linkedin.com/feed/update/urn:li:activity:7530968696723435520/',
   },
   {
     title: 'Merged open source pull requests, one line each',
     text: 'A small, focused fix for a real bug beats a big change. Fixes in redis-py, rhino, commons-math and more.',
-    tag: 'Open source',
+    tag: 'LinkedIn post',
+    href: 'https://www.linkedin.com/feed/update/urn:li:activity:7527476776563007488/',
   },
   {
     title: 'Inferred wins IdeaJam 2026',
     text: 'How we pitched a sovereign digital twin platform for healthcare and what the jury said.',
-    tag: 'Startup',
+    tag: 'LinkedIn post',
+    href: 'https://www.linkedin.com/feed/update/urn:li:activity:7462457078817652737/',
   },
 ];
 

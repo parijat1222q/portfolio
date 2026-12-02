@@ -147,14 +147,15 @@ export default async function Home() {
           </div>
         </section>
 
-        <section className="section" aria-labelledby="write-h">
-          <Heading n="04" id="write-h">Writing</Heading>
+        <section id="blog" className="section" aria-labelledby="write-h">
+          <Heading n="04" id="write-h">Blog</Heading>
           <div className="posts">
             {writing.map((w, i) => (
               <Reveal as="article" key={w.title} delay={i * 80} className="post">
                 <p className="mono kind">{w.tag}</p>
-                <h3>{w.title}</h3>
+                <h3><a href={w.href} rel="noopener noreferrer">{w.title}</a></h3>
                 <p>{w.text}</p>
+                <a className="read" href={w.href} rel="noopener noreferrer">Read on {w.tag === 'Medium' ? 'Medium' : 'LinkedIn'} <span aria-hidden="true">&rarr;</span></a>
               </Reveal>
             ))}
           </div>
@@ -170,7 +171,7 @@ export default async function Home() {
           <ul className="certs">
             {certifications.map((c, i) => (
               <Reveal as="li" key={c.name} delay={(i % 3) * 50}>
-                <p className="c-name">{c.name}</p>
+                <p className="c-name"><a href={c.href} rel="noopener noreferrer">{c.name}<span className="sr">, view credential</span></a></p>
                 <p className="c-by">{c.by}</p>
                 <p className="mono c-when">{c.when}</p>
               </Reveal>
