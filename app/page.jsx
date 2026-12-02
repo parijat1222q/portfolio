@@ -2,8 +2,9 @@ import Image from 'next/image';
 import Reveal from '../components/Reveal';
 import Spotlight from '../components/Spotlight';
 import {
-  SITE, MERGED_PRS_URL, stats, experience, openSource, projects, certifications, writing, skills,
+  SITE, MERGED_PRS_URL, experience, projects, certifications, writing, skills,
 } from './data';
+import { getMergedPrs, buildStats } from './github';
 
 const jsonLd = {
   '@context': 'https://schema.org',
@@ -29,7 +30,11 @@ function Heading({ n, children, id }) {
   );
 }
 
-export default function Home() {
+export const revalidate = 86400;
+
+export default async function Home() {
+  const gh = await getMergedPrs();
+  const statCards = buildStats(gh.prCount, gh.repoCount);
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
@@ -76,7 +81,7 @@ export default function Home() {
         </section>
 
         <section className="stats" aria-label="Highlights">
-          {stats.map((s, i) => (
+          {statCards.map((s, i) => (
             <Reveal key={s.label} delay={i * 80} className="stat">
               <p className="stat-v">{s.value}</p>
               <p className="stat-l">{s.label}</p>
@@ -110,14 +115,14 @@ export default function Home() {
         <section id="open-source" className="section" aria-labelledby="oss-h">
           <Heading n="02" id="oss-h">Open source</Heading>
           <Reveal as="p" className="intro">
-            I look for real bugs in libraries people depend on and send small, clean fixes. Six of my merged pull requests:
+            I look for real bugs in libraries people depend on and send small, clean fixes. My latest merged pull requests:
           </Reveal>
           <ul className="oss">
-            {openSource.map((o, i) => (
+            {gh.cards.map((o, i) => (
               <Reveal as="li" key={o.href} delay={(i % 2) * 60}>
                 <a className="mono" href={o.href} rel="noopener noreferrer">{o.repo} #{o.pr}</a>
                 <h3>{o.title}</h3>
-                <p>{o.note}</p>
+                {o.merged ? <p>Merged {new Date(o.merged).toLocaleDateString('en-GB', { month: 'short', year: 'numeric', timeZone: 'UTC' })}</p> : <p>{o.note}</p>}
               </Reveal>
             ))}
           </ul>
